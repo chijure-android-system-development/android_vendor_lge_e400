@@ -30,6 +30,7 @@ PRODUCT_COPY_FILES += \
     vendor/lge/e400/proprietary/lib/libgsl.so:system/lib/libgsl.so \
     vendor/lge/e400/proprietary/lib/libmmjpeg.so:system/lib/libmmjpeg.so \
     vendor/lge/e400/proprietary/lib/libmmipl.so:system/lib/libmmipl.so \
+    vendor/lge/e400/proprietary/lib/liboemcamera.so:system/lib/liboemcamera.so \
     vendor/lge/e400/proprietary/lib/libchromatix_hi542_preview.so:system/lib/libchromatix_hi542_preview.so \
     vendor/lge/e400/proprietary/etc/firmware/wlan/volans/WCN1314_cfg.dat:system/etc/firmware/wlan/volans/WCN1314_cfg.dat \
     vendor/lge/e400/proprietary/etc/firmware/wlan/volans/WCN1314_qcom_wlan_nv.bin:system/etc/firmware/wlan/volans/WCN1314_qcom_wlan_nv.bin \
@@ -90,6 +91,7 @@ PRODUCT_COPY_FILES += \
     vendor/lge/e400/proprietary/lib/libOmxAacEnc.so:system/lib/libOmxAacEnc.so \
     vendor/lge/e400/proprietary/lib/libOmxAacDec.so:system/lib/libOmxAacDec.so \
     vendor/lge/e400/proprietary/bin/hci_qcomm_init:system/bin/hci_qcomm_init \
-    vendor/lge/e400/proprietary/bin/hciattach:system/bin/hciattach \
     vendor/lge/e400/proprietary/bin/mm-qcamera-daemon:system/bin/mm-qcamera-daemon \
-    vendor/lge/e400/proprietary/lib/libaudioeq.so:system/lib/libaudioeq.so
+    vendor/lge/e400/proprietary/lib/libaudioeq.so:system/lib/libaudioeq.so \
+    vendor/lge/e400/proprietary/lib/modules/librasdioif.ko:system/lib/modules/librasdioif.ko \
+    vendor/lge/e400/proprietary/lib/modules/scsi_wait_scan.ko:system/lib/modules/scsi_wait_scan.ko \
