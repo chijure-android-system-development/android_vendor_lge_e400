@@ -36,6 +36,7 @@ PRODUCT_COPY_FILES += \
     vendor/lge/e400/proprietary/lib/libgsl.so:system/lib/libgsl.so \
     vendor/lge/e400/proprietary/lib/liblgdrm.so:system/lib/liblgdrm.so \
     vendor/lge/e400/proprietary/lib/libmmjpeg.so:system/lib/libmmjpeg.so \
+    vendor/lge/e400/proprietary/lib/libcamera.so:system/lib/libcamera.e400.so \
     vendor/lge/e400/proprietary/lib/libmmipl.so:system/lib/libmmipl.so \
     vendor/lge/e400/proprietary/lib/liboemcamera.so:system/lib/liboemcamera.so \
     vendor/lge/e400/proprietary/lib/libchromatix_hi542_preview.so:system/lib/libchromatix_hi542_preview.so \
@@ -101,3 +102,5 @@ PRODUCT_COPY_FILES += \
     vendor/lge/e400/proprietary/bin/hci_qcomm_init:system/bin/hci_qcomm_init \
     vendor/lge/e400/proprietary/lib/libaudioeq.so:system/lib/libaudioeq.so \
     vendor/lge/e400/proprietary/lib/lib_LG_fastaf.so:system/lib/lib_LG_fastaf.so
+    vendor/lge/e400/proprietary/lib/libOmxCore.so:system/lib/libOmxCore.so \
+    vendor/lge/e400/proprietary/lib/libmm-omxcore.so:system/lib/libmm-omxcore.so \
