@@ -113,4 +113,9 @@ PRODUCT_COPY_FILES += \
     vendor/lge/e400/proprietary/bin/ds_fmc_appd:system/bin/ds_fmc_appd \
     vendor/lge/e400/proprietary/etc/init.qcom.fm.sh:system/etc/init.qcom.fm.sh \
     vendor/lge/e400/proprietary/lib/libaudioeq.so:system/lib/libaudioeq.so \
-    vendor/lge/e400/proprietary/lib/lib_LG_fastaf.so:system/lib/lib_LG_fastaf.so
+    vendor/lge/e400/proprietary/lib/lib_LG_fastaf.so:system/lib/lib_LG_fastaf.so \
+    vendor/lge/e400/proprietary/lib/hw/gps.default.so:system/lib/hw/gps.default.so \
+    vendor/lge/e400/proprietary/lib/libloc_api-rpc-qc.so:system/lib/libloc_api-rpc-qc.so \
+    vendor/lge/e400/proprietary/lib/libgps.utils.so:system/lib/libgps.utils.so \
+    vendor/lge/e400/proprietary/lib/libcommondefs.so:system/lib/libcommondefs.so \
+    vendor/lge/e400/proprietary/lib/librpc.so:system/lib/librpc.so
