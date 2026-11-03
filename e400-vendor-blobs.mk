@@ -16,29 +16,46 @@
 
 # Prebuilt libraries that are needed to build open-source libraries
 PRODUCT_COPY_FILES += \
+    vendor/lge/e400/proprietary/lib/hw/lights.msm7k.so:system/lib/hw/lights.msm7x27a.so \
     vendor/lge/e400/proprietary/lib/hw/lights.msm7k.so:system/lib/hw/lights.msm7k.so \
     vendor/lge/e400/proprietary/lib/hw/gralloc.msm7k.so:system/lib/hw/gralloc.msm7k.so \
     vendor/lge/e400/proprietary/lib/hw/copybit.msm7k.so:system/lib/hw/copybit.msm7k.so \
     vendor/lge/e400/proprietary/lib/hw/sensors.default.so:system/lib/hw/sensors.default.so \
     vendor/lge/e400/proprietary/bin/sensord:system/bin/sensord \
-    vendor/lge/e400/proprietary/lib/egl/libEGL_adreno200.so:system/lib/egl/libEGL_adreno200.so \
-    vendor/lge/e400/proprietary/lib/egl/libGLESv1_CM_adreno200.so:system/lib/egl/libGLESv1_CM_adreno200.so \
-    vendor/lge/e400/proprietary/lib/egl/libGLESv2_adreno200.so:system/lib/egl/libGLESv2_adreno200.so \
-    vendor/lge/e400/proprietary/lib/egl/libq3dtools_adreno200.so:system/lib/egl/libq3dtools_adreno200.so \
-    vendor/lge/e400/proprietary/lib/egl/eglsubAndroid.so:system/lib/egl/eglsubAndroid.so \
+    vendor/lge/e400/proprietary-adreno-jb/egl/libEGL_adreno200.so:system/lib/egl/libEGL_adreno200.so \
+    vendor/lge/e400/proprietary-adreno-jb/egl/libGLESv1_CM_adreno200.so:system/lib/egl/libGLESv1_CM_adreno200.so \
+    vendor/lge/e400/proprietary-adreno-jb/egl/libGLESv2_adreno200.so:system/lib/egl/libGLESv2_adreno200.so \
+    vendor/lge/e400/proprietary-adreno-jb/egl/libq3dtools_adreno200.so:system/lib/egl/libq3dtools_adreno200.so \
+    vendor/lge/e400/proprietary-adreno-jb/egl/eglsubAndroid.so:system/lib/egl/eglsubAndroid.so \
     vendor/lge/e400/proprietary/etc/firmware/yamato_pfp.fw:system/etc/firmware/yamato_pfp.fw \
     vendor/lge/e400/proprietary/etc/firmware/yamato_pm4.fw:system/etc/firmware/yamato_pm4.fw \
     vendor/lge/e400/proprietary/lib/libOpenVG.so:system/lib/libOpenVG.so \
     vendor/lge/e400/proprietary/lib/libC2D2.so:system/lib/libC2D2.so \
     vendor/lge/e400/proprietary/lib/libstagefrighthw.so:system/lib/libstagefrighthw.so \
-    vendor/lge/e400/proprietary/lib/libgsl.so:system/lib/libgsl.so \
+    vendor/lge/e400/proprietary-adreno-jb/libgsl.so:system/lib/libgsl.so \
+    vendor/lge/e400/proprietary-adreno-jb/libsc-a2xx.so:system/lib/libsc-a2xx.so \
     vendor/lge/e400/proprietary/lib/liblgdrm.so:system/lib/liblgdrm.so \
     vendor/lge/e400/proprietary/lib/libmmjpeg.so:system/lib/libmmjpeg.so \
     vendor/lge/e400/proprietary/lib/libmmipl.so:system/lib/libmmipl.so \
     vendor/lge/e400/proprietary/lib/liboemcamera.so:system/lib/liboemcamera.so \
-    vendor/lge/e400/proprietary/lib/libcamera.so:system/lib/libcamera.e400.so \
+    vendor/lge/e400/proprietary/lib/libmmcamera_faceproc.so:system/lib/libmmcamera_faceproc.so \
+    vendor/lge/e400/proprietary/lib/libmmosal.so:system/lib/libmmosal.so \
+    vendor/lge/e400/proprietary/lib/libmmcamera_interface2.so:system/lib/libmmcamera_interface2.so \
+    vendor/lge/e400/proprietary/lib/libmmcamera_statsproc31.so:system/lib/libmmcamera_statsproc31.so \
+    vendor/lge/e400/proprietary/lib/libmmcamera_hdr_lib.so:system/lib/libmmcamera_hdr_lib.so \
+    vendor/lge/e400/proprietary/lib/libgemini.so:system/lib/libgemini.so \
+    vendor/lge/e400/proprietary/lib/libmmcamera_frameproc.so:system/lib/libmmcamera_frameproc.so \
+    vendor/lge/e400/proprietary/lib/libimage-jpeg-enc-omx-comp.so:system/lib/libimage-jpeg-enc-omx-comp.so \
+    vendor/lge/e400/proprietary/lib/libmmcamera_image_stab.so:system/lib/libmmcamera_image_stab.so \
+    vendor/lge/e400/proprietary/lib/libmmcamera_wavelet_lib.so:system/lib/libmmcamera_wavelet_lib.so \
+    vendor/lge/e400/proprietary/lib/libmmparser.so:system/lib/libmmparser.so \
+    vendor/lge/e400/proprietary/lib/libmmstillomx.so:system/lib/libmmstillomx.so \
+    vendor/lge/e400/proprietary/lib/libimage-omx-common.so:system/lib/libimage-omx-common.so \
+    vendor/lge/e400/proprietary/lib/hw/vendor-camera.msm7x27a.so:system/lib/hw/vendor-camera.msm7x27a.so \
+    vendor/lge/e400/proprietary/bin/mm-qcamera-daemon:system/bin/mm-qcamera-daemon \
     vendor/lge/e400/proprietary/lib/libchromatix_hi542_preview.so:system/lib/libchromatix_hi542_preview.so \
     vendor/lge/e400/proprietary/etc/firmware/wlan/volans/WCN1314_cfg.dat:system/etc/firmware/wlan/volans/WCN1314_cfg.dat \
+    vendor/lge/e400/proprietary/etc/firmware/wlan/volans/WCN1314_qcom_cfg.ini:system/etc/firmware/wlan/volans/WCN1314_qcom_cfg.ini \
     vendor/lge/e400/proprietary/etc/firmware/wlan/volans/WCN1314_qcom_wlan_nv.bin:system/etc/firmware/wlan/volans/WCN1314_qcom_wlan_nv.bin \
     vendor/lge/e400/proprietary/etc/firmware/wlan/volans/WCN1314_qcom_fw.bin:system/etc/firmware/wlan/volans/WCN1314_qcom_fw.bin \
     vendor/lge/e400/proprietary/lib/libwmsts.so:system/lib/libwmsts.so \
@@ -71,11 +88,11 @@ PRODUCT_COPY_FILES += \
     vendor/lge/e400/proprietary/lib/libdss.so:system/lib/libdss.so \
     vendor/lge/e400/proprietary/lib/libdssock.so:system/lib/libdssock.so \
     vendor/lge/e400/proprietary/lib/libdsi_netctrl.so:system/lib/libdsi_netctrl.so \
+    vendor/lge/e400/proprietary/lib/libqdi.so:system/lib/libqdi.so \
+    vendor/lge/e400/proprietary/lib/liblgsecclk.so:system/lib/liblgsecclk.so \
     vendor/lge/e400/proprietary/lib/libdiag.so:system/lib/libdiag.so \
     vendor/lge/e400/proprietary/lib/libcm.so:system/lib/libcm.so \
     vendor/lge/e400/proprietary/lib/libauth.so:system/lib/libauth.so \
-    vendor/lge/e400/proprietary/lib/libril.so:system/lib/libril.so \
-    vendor/lge/e400/proprietary/bin/rild:system/bin/rild \
     vendor/lge/e400/proprietary/bin/qmuxd:system/bin/qmuxd \
     vendor/lge/e400/proprietary/bin/qmiproxy:system/bin/qmiproxy \
     vendor/lge/e400/proprietary/bin/netmgrd:system/bin/netmgrd \
